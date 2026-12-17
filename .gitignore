@@ -1,0 +1,58 @@
+# ===== 비밀 정보 (절대 올리지 않음) =====
+# 환경 변수 파일 (.env, .env.local, .env.production 등)
+.env
+.env.*
+*.env
+# 예시 파일은 올려도 됨 (실제 키 없이 형식만 담는 용도)
+!.env.example
+!.env.sample
+!.env.template
+
+# API 키·토큰·인증 정보 파일
+*secret*
+*secrets*
+*credential*
+*credentials*
+*apikey*
+*api_key*
+*api-key*
+*token*.json
+*token*.txt
+service-account*.json
+client_secret*.json
+.npmrc
+.pypirc
+.netrc
+
+# 인증서·개인 키
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+
+# ===== 의존성·빌드 결과물 =====
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+dist/
+build/
+.next/
+.cache/
+
+# ===== 로그·임시 파일 =====
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 에디터·도구 개인 설정 =====
+.vscode/
+.idea/
+.claude/settings.local.json
